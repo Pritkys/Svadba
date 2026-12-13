@@ -1,0 +1,598 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Светлана & Дмитрий — 08.07.2027</title>
+  
+  <!-- Preload local calligraphic script font so cover renders immediately -->
+  <link rel="preload" href="assets/fonts/great-vibes-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+  <!-- Google Fonts: Prata, Cormorant Garamond, Great Vibes (Good Vibes Pro), Comforter, Marck Script, Montserrat -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Comforter&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,400&family=Great+Vibes&family=Marck+Script&family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Prata&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="css/style.css?v=20261213-photos">
+</head>
+<body class="locked">
+
+  <!-- ======================================================================
+       1. ОБЛОЖКА САЙТА (ПЛОТНЫЙ ПОЛАРОИД-КОЛЛАЖ НА БОРДОВОМ ФОНЕ + ТУМБЛЕР)
+       ====================================================================== -->
+  <div class="cover-overlay" id="cover-overlay">
+    <!-- Dense Polaroid Collage Wrapper -->
+    <div class="cover-polaroid-collage">
+      <!-- 1. Верхняя левая -->
+      <div class="cover-polaroid polaroid-pos-1">
+        <img src="assets/images/IMG_8797.webp" alt="Светлана и Дмитрий" class="polaroid-img">
+      </div>
+      <!-- 2. Верхняя правая -->
+      <div class="cover-polaroid polaroid-pos-2">
+        <img src="assets/images/IMG_8801.webp" alt="Светлана и Дмитрий" class="polaroid-img">
+      </div>
+      <!-- 3. Верхняя крайняя правая -->
+      <div class="cover-polaroid polaroid-pos-3">
+        <img src="assets/images/IMG_8774.webp" alt="Светлана и Дмитрий" class="polaroid-img">
+      </div>
+      <!-- 4. Центральная левая -->
+      <div class="cover-polaroid polaroid-pos-4">
+        <img src="assets/images/IMG_9241.webp" alt="Светлана и Дмитрий" class="polaroid-img">
+      </div>
+      <!-- 5. Центральная правая -->
+      <div class="cover-polaroid polaroid-pos-5">
+        <img src="assets/images/IMG_9147.webp" alt="Светлана и Дмитрий" class="polaroid-img">
+      </div>
+      <!-- 6. Нижняя крайняя левая -->
+      <div class="cover-polaroid polaroid-pos-6">
+        <img src="assets/images/IMG_8786.webp" alt="Светлана и Дмитрий" class="polaroid-img">
+      </div>
+      <!-- 7. Нижняя центральная -->
+      <div class="cover-polaroid polaroid-pos-7">
+        <img src="assets/images/IMG_9243.webp" alt="Светлана и Дмитрий" class="polaroid-img">
+      </div>
+      <!-- 8. Нижняя крайняя правая -->
+      <div class="cover-polaroid polaroid-pos-8">
+        <img src="assets/images/IMG_9244.webp" alt="Светлана и Дмитрий" class="polaroid-img">
+      </div>
+
+      <!-- Soft vignette & radial darkener over collage -->
+      <div class="cover-collage-overlay"></div>
+    </div>
+
+    <!-- Centered Content -->
+    <div class="cover-centered-content">
+      <h1 class="cover-script-title">Поздравляем!</h1>
+      <p class="cover-script-subtitle">ВЫ ПОПАЛИ В КРУГ<br>ИЗБРАННЫХ</p>
+
+      <!-- Interactive Swipe/Drag Slider -->
+      <div class="cover-slider-track" id="cover-slider-track" role="slider" aria-label="Проведи, чтобы открыть" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" tabindex="0">
+        <span class="cover-slider-text" id="cover-slider-text">Открыть приглашение</span>
+        <div class="cover-slider-handle" id="cover-slider-handle">
+          <svg viewBox="0 0 24 24" class="slider-arrow-icon" fill="none" stroke="#222222" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="5" y1="12" x2="19" y2="12"></line>
+            <polyline points="12 5 19 12 12 19"></polyline>
+          </svg>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ======================================================================
+       2. ОСНОВНОЙ САЙТ
+       ====================================================================== -->
+  <main class="page-container">
+
+    <!-- ==================================================================
+         ПРИВЕТСТВЕННОЕ ФОТО (ПОЛНОЭКРАННОЕ ФОТО + ПРОЗРАЧНЫЙ РАЗРЕЗ Д & С)
+         ================================================================== -->
+    <section class="welcome-fullscreen-hero" id="block-welcome">
+      <img src="assets/images/IMG_9238.webp" alt="Дмитрий и Светлана" class="welcome-hero-photo">
+      <div class="welcome-bottom-gradient" aria-hidden="true"></div>
+
+      <div class="welcome-hero-content">
+        <div class="welcome-monogram-cut">
+          <div class="welcome-monogram-letters" aria-hidden="true">
+            <span>Д</span>
+            <span>С</span>
+          </div>
+          <div class="welcome-monogram-band">
+            <span class="monogram-name"><span class="name-script-initial">Д</span><span class="name-serif-rest">МИТРИЙ</span></span>
+            <span class="monogram-amp">&amp;</span>
+            <span class="monogram-name"><span class="name-script-initial">С</span><span class="name-serif-rest">ВЕТЛАНА</span></span>
+          </div>
+        </div>
+
+        <div class="welcome-hero-footer-text">мы женимся!</div>
+        <div class="welcome-hero-bottom-line" aria-hidden="true"></div>
+      </div>
+    </section>
+
+    <!-- ==================================================================
+         БЛОК «НАШЕМУ КРУГУ» (ЧИСТЫЙ МНОГОСЛОЙНЫЙ КОНВЕРТ + ПОЛНОШИРИННАЯ ЛИНИЯ)
+         ================================================================== -->
+    <section class="wedding-block friends-block" id="block-friends">
+      <!-- Layer 1: Seamless 1px SVG diagonal vector line passing behind the envelope -->
+      <div class="fullwidth-ribbon-wrap" style="top: 140px; height: 180px;">
+        <svg style="width: 100%; height: 180px;" viewBox="0 0 500 180" fill="none" preserveAspectRatio="none">
+          <path class="animated-line-path" d="M -25 150 C 130 115, 310 65, 525 20" stroke="#9e1b22" stroke-width="1" vector-effect="non-scaling-stroke" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+        </svg>
+      </div>
+
+      <div class="friends-title-wrap scroll-reveal">
+        <h2 class="friends-main-title">
+          <span>нашему</span>
+          <span>кругу</span>
+        </h2>
+      </div>
+
+      <div class="envelope-scene-stage scroll-reveal delay-1">
+        <!-- Unified envelope assembly in single rotated container -->
+        <div class="envelope-assembly">
+          <!-- 1. Deep wine envelope body -->
+          <div class="envelope-body-layer">
+            <svg viewBox="0 0 340 230" fill="none" class="envelope-body-svg" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <linearGradient id="env-base-grad" x1="0" y1="0" x2="340" y2="230" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#8a131c"/>
+                  <stop offset="100%" stop-color="#55080e"/>
+                </linearGradient>
+              </defs>
+              <rect x="0" y="0" width="340" height="230" rx="3" fill="url(#env-base-grad)"/>
+              <path d="M 0 0 L 170 115 L 0 230 Z" fill="#4a060c" opacity="0.45" />
+              <path d="M 340 0 L 170 115 L 340 230 Z" fill="#40050a" opacity="0.55" />
+              <path d="M 0 230 L 170 110 L 340 230 Z" fill="#750f17" />
+            </svg>
+          </div>
+
+          <!-- 2. Realistic paperclip back loop (tucked behind the card) -->
+          <div class="envelope-clip-back">
+            <svg viewBox="0 0 30 70" fill="none" class="paperclip-svg" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <linearGradient id="clip-metal-back" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#cfc7bd"/>
+                  <stop offset="50%" stop-color="#9e9485"/>
+                  <stop offset="100%" stop-color="#736a5c"/>
+                </linearGradient>
+              </defs>
+              <!-- Inner tongue behind the sheet -->
+              <path d="M 19 16 L 19 46 C 19 52, 11 52, 11 46 L 11 28" stroke="url(#clip-metal-back)" stroke-width="1.8" stroke-linecap="round" fill="none"/>
+            </svg>
+          </div>
+
+          <!-- 3. Pristine white card with unified body font (Montserrat) -->
+          <div class="envelope-card-layer">
+            <p class="friends-letter-text">В нашей истории было много тихих вечеров, больших планов и маленьких чудес, которые привели нас сюда. Но главное сокровище этой дороги — люди, которые шли рядом и поддерживали нас. Мы хотим сказать вам «спасибо» не громкими тостами, а одним тёплым днём, где мы просто будем вместе. Ждём вас с открытым сердцем.</p>
+          </div>
+
+          <!-- 4. Envelope top flap strictly matching envelope body edges -->
+          <div class="envelope-flap-layer">
+            <svg viewBox="0 0 340 76" fill="none" class="envelope-flap-svg" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <linearGradient id="env-flap-grad" x1="170" y1="0" x2="170" y2="76" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#931620"/>
+                  <stop offset="100%" stop-color="#690b12"/>
+                </linearGradient>
+                <filter id="flap-shadow" x="-10%" y="-10%" width="120%" height="140%">
+                  <feDropShadow dx="0" dy="4" stdDeviation="4" flood-color="rgba(0,0,0,0.35)"/>
+                </filter>
+              </defs>
+              <path d="M 1 0 L 170 70 L 339 0 Z" fill="url(#env-flap-grad)" filter="url(#flap-shadow)"/>
+            </svg>
+          </div>
+
+          <!-- 5. Realistic paperclip front loop (over flap and card) -->
+          <div class="envelope-clip-front">
+            <svg viewBox="0 0 30 70" fill="none" class="paperclip-svg" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <linearGradient id="clip-metal-front" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#ffffff"/>
+                  <stop offset="20%" stop-color="#f5f0e8"/>
+                  <stop offset="60%" stop-color="#d4cbbe"/>
+                  <stop offset="100%" stop-color="#9e9485"/>
+                </linearGradient>
+                <filter id="clip-front-shadow" x="-30%" y="-30%" width="160%" height="160%">
+                  <feDropShadow dx="1" dy="2" stdDeviation="1.5" flood-color="rgba(0,0,0,0.28)"/>
+                </filter>
+              </defs>
+              <!-- Outer frame and arch in front of the sheet -->
+              <path d="M 25 24 L 25 54 C 25 64, 5 64, 5 54 L 5 16 C 5 6, 19 6, 19 16" stroke="url(#clip-metal-front)" stroke-width="1.8" stroke-linecap="round" fill="none" filter="url(#clip-front-shadow)"/>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================================================================
+         БЛОК «ТОРЖЕСТВО СОСТОИТСЯ» (БЕСКОНЕЧНАЯ КАРУСЕЛЬ + ДАТА В ЛИНИЯХ)
+         ================================================================== -->
+    <section class="wedding-block" id="block-date">
+      <h2 class="block-title date-main-title scroll-reveal">ТОРЖЕСТВО<br>СОСТОИТСЯ</h2>
+
+      <!-- Бесконечная свайпаемая карусель (массив фото настраивается в js/main.js -> DATE_CAROUSEL_PHOTOS) -->
+      <div class="date-carousel-viewport scroll-reveal delay-1" id="date-carousel-viewport" aria-label="Галерея фотографий">
+        <div class="date-carousel-track" id="date-carousel-track"></div>
+      </div>
+
+      <!-- Дата между двумя тонкими линиями -->
+      <div class="date-lines-box scroll-reveal delay-2" aria-label="08 07 2027">
+        <span class="date-lined-num">08</span>
+        <span class="date-lined-sep" aria-hidden="true"></span>
+        <span class="date-lined-num">07</span>
+        <span class="date-lined-sep" aria-hidden="true"></span>
+        <span class="date-lined-num">2027</span>
+      </div>
+
+      <p class="date-time-caption scroll-reveal delay-2">ЧЕТВЕРГ • НАЧАЛО В 15:00</p>
+    </section>
+
+    <!-- ==================================================================
+         БЛОК «МЕСТО ПРОВЕДЕНИЯ» (ШРИФТЫ КАК НА ПРИМЕРЕ, ЕДИНЫЙ СТИЛЬ)
+         ================================================================== -->
+    <section class="wedding-block" id="block-venue">
+      <h2 class="venue-main-title scroll-reveal">
+        <span>МЕСТО</span>
+        <span>ПРОВЕДЕНИЯ</span>
+      </h2>
+      <div class="venue-script-subtitle scroll-reveal delay-1">Save the place!</div>
+
+      <p class="venue-desc-text scroll-reveal delay-1">
+        Нашу свадьбу мы решили провести в красивом месте, расположенном на берегу реки
+      </p>
+
+      <figure class="venue-image-frame scroll-reveal delay-2">
+        <img src="assets/images/iva_venue.webp" alt="Банкетный зал «Ива» в Омске">
+        <figcaption class="venue-address-box">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg>
+          <h3>Банкетный зал «Ива»</h3>
+          <p>г. Омск, наб. Тухачевского, 1а/1</p>
+        </figcaption>
+      </figure>
+    </section>
+
+    <!-- ==================================================================
+         БЛОК «ТАЙМИНГ» (АККУРАТНЫЙ МИНИМАЛИСТИЧНЫЙ ТАЙМЛАЙН БЕЗ ПЕРЕСЕЧЕНИЙ)
+         ================================================================== -->
+    <section class="wedding-block" id="block-timing">
+      <div class="timing-wrapper">
+        <!-- Elegant subtle background accent curves framing column without crossing text -->
+        <div class="fullwidth-ribbon-wrap" style="top: 20px; height: 500px; pointer-events: none;">
+          <svg style="width: 100%; height: 500px;" viewBox="0 0 500 500" fill="none" preserveAspectRatio="none">
+            <path class="animated-line-path" d="M -30 60 C 140 180, 80 340, -30 460" stroke="#9e1b22" stroke-width="1" opacity="0.6" vector-effect="non-scaling-stroke" stroke-linecap="round" fill="none"/>
+            <path class="animated-line-path" d="M 530 140 C 410 240, 420 380, 530 440" stroke="#9e1b22" stroke-width="1" opacity="0.5" vector-effect="non-scaling-stroke" stroke-linecap="round" fill="none"/>
+          </svg>
+        </div>
+
+        <div class="timing-header-group scroll-reveal">
+          <h2 class="timing-main-title">ТАЙМИНГ</h2>
+          <div class="timing-script-subtitle">Of the day</div>
+        </div>
+
+        <div class="timing-items-column">
+          <div class="timing-single-item scroll-reveal delay-1">
+            <div class="timing-time">15:00</div>
+            <div class="timing-desc"><strong>Сбор гостей</strong><br>Обнимаемся, пьём игристое и настраиваемся на праздник</div>
+          </div>
+
+          <div class="timing-single-item scroll-reveal delay-2">
+            <div class="timing-time">16:00</div>
+            <div class="timing-desc"><strong>Церемония</strong><br>Время для теплых слов, нежности и слёз счастья</div>
+          </div>
+
+          <div class="timing-single-item scroll-reveal delay-3">
+            <div class="timing-time">17:00</div>
+            <div class="timing-desc"><strong>Банкет</strong><br>Празднуем, танцуем, смеёмся и делимся теплом.</div>
+          </div>
+
+          <div class="timing-single-item scroll-reveal delay-3">
+            <div class="timing-finish-title">ЗАВЕРШЕНИЕ ВЕЧЕРА</div>
+            <div class="timing-desc">Неизвестно..</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================================================================
+         БЛОК «ДРЕСС-КОД» (DIDOT СТИЛЬ, LADIES & GENTS КУРСИВОМ)
+         ================================================================== -->
+    <section class="wedding-block" id="block-dresscode">
+      <div class="fullwidth-ribbon-wrap" style="top: 10px; height: 55px;">
+        <svg class="parallax-ribbon" data-speed="-0.10" style="width: 100%; height: 55px;" viewBox="0 0 500 55" fill="none" preserveAspectRatio="none">
+          <path class="animated-line-path" d="M -25 35 C 160 10, 340 10, 525 35" stroke="#9e1b22" stroke-width="1" vector-effect="non-scaling-stroke" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+        </svg>
+      </div>
+
+      <h2 class="dresscode-main-title scroll-reveal">ДРЕСС-КОД</h2>
+
+      <p class="dress-code-intro scroll-reveal delay-1">
+        Нам будет очень приятно, если вы учтете наши пожелания и предпочтете вечерние наряды в предоставленной ниже гамме
+      </p>
+
+      <div class="dress-code-swatches scroll-reveal delay-2" id="dress-code-palette-container">
+        <div class="swatch-item" role="img" aria-label="Шоколадный" title="Шоколадный" style="background-color: #412d22;"></div>
+        <div class="swatch-item" role="img" aria-label="Голубой" title="Голубой" style="background-color: #a5caff;"></div>
+        <div class="swatch-item" role="img" aria-label="Песочный" title="Песочный" style="background-color: #c9b197;"></div>
+      </div>
+
+      <div class="dress-section-group scroll-reveal">
+        <div class="dress-gender-title dress-script-title">Ladies</div>
+        
+        <div class="dress-collage-stage">
+          <!-- Background smooth subtle SVG line -->
+          <svg class="dress-collage-bg-line" viewBox="0 0 450 420" fill="none" preserveAspectRatio="none">
+            <path d="M -20 180 C 120 80, 320 340, 480 220" stroke="#9e1b22" stroke-width="1" opacity="0.65" vector-effect="non-scaling-stroke" stroke-linecap="round"/>
+          </svg>
+
+          <!-- 3. Среднее вертикальное слева (z-index: 1) -->
+          <div class="collage-item collage-pos-3">
+            <img src="assets/images/dress-lady-3.webp?v=studio" alt="Песочное платье-футляр без рукавов" loading="lazy">
+          </div>
+
+          <!-- 1. Крупное центральное вертикальное (z-index: 2) -->
+          <div class="collage-item collage-pos-1">
+            <img src="assets/images/dress-lady-1.webp?v=studio" alt="Голубое платье в пол с воротником-халтером" loading="lazy">
+          </div>
+
+          <!-- 2. Небольшое сверху справа (z-index: 3) -->
+          <div class="collage-item collage-pos-2">
+            <img src="assets/images/dress-lady-2.webp?v=studio" alt="Шоколадное атласное платье на бретелях" loading="lazy">
+          </div>
+
+          <!-- 4. Вертикальное снизу слева (z-index: 3) -->
+          <div class="collage-item collage-pos-4">
+            <img src="assets/images/dress-lady-4.webp?v=summer" alt="Шоколадный жилет и широкие песочные брюки" loading="lazy">
+          </div>
+
+          <!-- 5. Вертикальное снизу справа (z-index: 3) -->
+          <div class="collage-item collage-pos-5">
+            <img src="assets/images/dress-lady-5.webp?v=summer" alt="Голубая блуза и шоколадная атласная юбка миди" loading="lazy">
+          </div>
+        </div>
+      </div>
+
+      <!-- ============================================================
+           // Фото дресс-кода Gents 1-5
+           Замените пути ниже на реальные референсы нарядов для мужчин:
+           1: Крупное центральное вертикальное фото (~52%)
+           2: Небольшое фото сверху справа (~26%)
+           3: Среднее вертикальное фото слева (~28%)
+           4: Вертикальное фото снизу слева (~36%)
+           5: Вертикальное фото снизу справа (~36%)
+           ============================================================ -->
+      <div class="dress-section-group scroll-reveal delay-1">
+        <div class="dress-gender-title dress-script-title">Gents</div>
+        
+        <div class="dress-collage-stage">
+          <!-- Background smooth subtle SVG line -->
+          <svg class="dress-collage-bg-line" viewBox="0 0 450 420" fill="none" preserveAspectRatio="none">
+            <path d="M 480 160 C 320 280, 140 100, -20 260" stroke="#9e1b22" stroke-width="1" opacity="0.65" vector-effect="non-scaling-stroke" stroke-linecap="round"/>
+          </svg>
+
+          <!-- 3. Среднее вертикальное слева (z-index: 1) -->
+          <div class="collage-item collage-pos-3">
+            <img src="assets/images/dress-gent-3.webp?v=studio" alt="Песочный двубортный костюм с шоколадной рубашкой" loading="lazy">
+          </div>
+
+          <!-- 1. Крупное центральное вертикальное (z-index: 2) -->
+          <div class="collage-item collage-pos-1">
+            <img src="assets/images/dress-gent-1.webp?v=studio" alt="Шоколадный костюм с песочной рубашкой" loading="lazy">
+          </div>
+
+          <!-- 2. Небольшое сверху справа (z-index: 3) -->
+          <div class="collage-item collage-pos-2">
+            <img src="assets/images/dress-gent-2.webp?v=studio" alt="Голубая рубашка с песочными брюками" loading="lazy">
+          </div>
+
+          <!-- 4. Вертикальное снизу слева (z-index: 3) -->
+          <div class="collage-item collage-pos-4">
+            <img src="assets/images/dress-gent-4.webp?v=studio" alt="Шоколадное трикотажное поло и льняные брюки" loading="lazy">
+          </div>
+
+          <!-- 5. Вертикальное снизу справа (z-index: 3) -->
+          <div class="collage-item collage-pos-5">
+            <img src="assets/images/dress-gent-5.webp?v=summer" alt="Песочная льняная рубашка с коротким рукавом и шоколадные брюки" loading="lazy">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================================================================
+         БЛОК «ПОЖЕЛАНИЯ» (ШРИФТ PRATA, ЕДИНЫЙ СТИЛЬ, СТОЛБИК С РАЗДЕЛИТЕЛЯМИ)
+         ================================================================== -->
+    <section class="wedding-block" id="block-wishes">
+      <h2 class="wishes-main-title scroll-reveal">ПОЖЕЛАНИЯ</h2>
+      <div class="wishes-script-subtitle scroll-reveal delay-1">Our wishes</div>
+
+      <!-- Тексты пожеланий: при необходимости редактируйте каждый блок <p class="wish-paragraph"> -->
+      <div class="wishes-vertical-wrap scroll-reveal delay-1">
+        <!-- Пожелание 1 -->
+        <p class="wish-paragraph">
+          Вместо букетов мы с трепетом примем подписанную от руки открытку с вашими тёплыми словами и вклад в наше общее будущее — то, что не завянет, а останется в памяти и поможет в наших семейных мечтах.
+        </p>
+
+        <div class="wish-vertical-stick" aria-hidden="true"></div>
+
+        <!-- Пожелание 2 -->
+        <p class="wish-paragraph">
+          Нам хочется провести этот вечер в живом общении и лёгкости, поэтому мы отказались от длинных официальных тостов и криков «горько». Просто обнимайтесь, смейтесь, танцуйте и наслаждайтесь праздником вместе с нами.
+        </p>
+
+        <div class="wish-vertical-stick" aria-hidden="true"></div>
+
+        <!-- Пожелание 3 -->
+        <p class="wish-paragraph">
+          А ещё мы пригласили замечательного фотографа, чтобы сохранить каждый момент — поэтому смело убирайте телефоны в карманы и просто проживайте этот день рядом с нами.
+        </p>
+      </div>
+    </section>
+
+    <!-- ==================================================================
+         БЛОК «АНКЕТА ГОСТЯ» (СВЕТЛЫЙ МИНИМАЛИЗМ + ВОЛНА + 2 ФОТО ВНАХЛЁСТ)
+         ================================================================== -->
+    <section class="rsvp-light-section" id="block-rsvp-callout">
+      <div class="rsvp-top-divider scroll-reveal"></div>
+
+      <h2 class="rsvp-section-title scroll-reveal">АНКЕТА<br>ГОСТЯ</h2>
+
+      <p class="rsvp-section-prompt scroll-reveal delay-1">
+        Пожалуйста, подтвердите Ваше присутствие на нашей свадьбе до
+      </p>
+
+      <div class="rsvp-section-date scroll-reveal delay-1">1 ИЮНЯ</div>
+
+      <button type="button" class="btn-rsvp-capsule btn-trigger-rsvp scroll-reveal delay-2">
+        ПОДТВЕРДИТЬ<br>ПРИСУТСТВИЕ
+      </button>
+
+      <div class="rsvp-collage-composition scroll-reveal delay-2">
+        <!-- Тонкая бордовая волна на фоне (full-bleed) -->
+        <div class="rsvp-wave-wrap" aria-hidden="true">
+          <svg viewBox="0 0 400 140" class="rsvp-wave-svg" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M -20 15 C 60 35, 95 115, 195 122 C 295 129, 345 75, 420 40" stroke="#7a1c24" stroke-width="1.2" vector-effect="non-scaling-stroke" />
+          </svg>
+        </div>
+
+        <!-- 1. Верхнее цветное фото (смещено вправо) -->
+        <img src="assets/images/IMG_8774.webp" alt="Светлана и Дмитрий" class="rsvp-overlap-photo rsvp-photo-top">
+
+        <!-- 2. Нижнее цветное фото (смещено влево внахлёст) -->
+        <img src="assets/images/IMG_9242.webp" alt="Светлана и Дмитрий" class="rsvp-overlap-photo rsvp-photo-bottom">
+      </div>
+    </section>
+
+    <!-- ==================================================================
+         БЛОК «ПЕСНЯ НЕВЕСТЫ»
+         ================================================================== -->
+    <section class="wedding-block" id="block-song">
+      <h2 class="block-title scroll-reveal">Песня невесты</h2>
+      <figure class="song-card scroll-reveal">
+        <img src="assets/images/IMG_8791.webp" alt="Светлана и Дмитрий" loading="lazy">
+        <figcaption>
+          <p>Я записала эту песню к нашей свадьбе и хочу поделиться ею с вами.</p>
+          <div class="song-signature">Светлана</div>
+        </figcaption>
+        <audio controls preload="none" aria-label="Песня Светланы" src="assets/audio/svetlana.mp3"></audio>
+      </figure>
+    </section>
+
+    <!-- ==================================================================
+         БЛОК «ДО СКОРОЙ ВСТРЕЧИ» (ВЫТЯНУТАЯ КАЛЛИГРАФИЧЕСКАЯ ПЕТЛЯ)
+         ================================================================== -->
+    <section class="wedding-block" id="block-seeyou">
+      <div class="seeyou-loop-container scroll-reveal">
+        <!-- Exact vector ribbon loop requested by user with right ends past viewport -->
+        <div class="fullwidth-ribbon-wrap" style="top: 0; height: 130px;">
+          <svg viewBox="0 0 400 130" style="width: 100%; height: 130px; overflow: visible;" fill="none" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+            <path d="M 420 8 C 375 56, 305 114, 185 114 C 80 114, 24 92, 24 66 C 24 40, 82 34, 168 34 C 272 34, 355 72, 420 108" stroke="#9e1b22" stroke-width="1" vector-effect="non-scaling-stroke" />
+          </svg>
+        </div>
+
+        <div class="seeyou-inside-loop">
+          <div class="seeyou-main-phrase">До скорой встречи!</div>
+          <div class="seeyou-love-phrase">С любовью</div>
+        </div>
+      </div>
+
+      <div class="seeyou-names-date scroll-reveal delay-1">
+        <div class="seeyou-couple-names">СВЕТЛАНА & ДМИТРИЙ</div>
+        <div class="seeyou-date-mark">08 • 07 • 2027</div>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <p>08.07.2027 • Светлана & Дмитрий</p>
+    </footer>
+
+  </main>
+
+  <!-- ======================================================================
+       МОДАЛЬНОЕ ОКНО АНКЕТЫ ГОСТЯ (RSVP)
+       ====================================================================== -->
+  <div class="rsvp-modal-overlay" id="rsvp-modal-overlay">
+    <div class="rsvp-modal-sheet">
+      <button type="button" class="modal-close-icon" id="btn-close-rsvp" aria-label="Закрыть">✕</button>
+
+      <div id="rsvp-form-body">
+        <h2 class="modal-sheet-title">АНКЕТА ГОСТЯ</h2>
+        <p class="modal-sheet-subtitle">Пожалуйста, подтвердите Ваше присутствие на нашей свадьбе до</p>
+        <div class="modal-sheet-deadline">1 июня</div>
+
+        <form id="rsvp-actual-form">
+          <div class="form-item">
+            <label class="form-item-label" for="guest-fullname">Ваше имя и фамилия</label>
+            <input type="text" id="guest-fullname" class="form-text-field" placeholder="Имя и Фамилия" required>
+          </div>
+
+          <div class="form-item">
+            <span class="form-item-label">Будете ли Вы на торжестве?</span>
+            <div class="form-radio-group">
+              <label class="form-radio-label">
+                <input type="radio" name="attendance" value="yes" checked>
+                <span class="radio-custom"></span>
+                <span>С удовольствием приду!</span>
+              </label>
+              <label class="form-radio-label">
+                <input type="radio" name="attendance" value="with_partner">
+                <span class="radio-custom"></span>
+                <span>Буду со второй половинкой</span>
+              </label>
+              <label class="form-radio-label">
+                <input type="radio" name="attendance" value="no">
+                <span class="radio-custom"></span>
+                <span>К сожалению, не смогу</span>
+              </label>
+            </div>
+          </div>
+
+          <div class="form-item">
+            <span class="form-item-label">Ваши предпочтения по напиткам</span>
+            <div class="form-checkbox-group">
+              <label class="form-checkbox-label">
+                <input type="checkbox" name="drinks" value="champagne">
+                <span class="checkbox-custom"></span>
+                <span>Шампанское / Игристое</span>
+              </label>
+              <label class="form-checkbox-label">
+                <input type="checkbox" name="drinks" value="white_wine">
+                <span class="checkbox-custom"></span>
+                <span>Белое вино</span>
+              </label>
+              <label class="form-checkbox-label">
+                <input type="checkbox" name="drinks" value="red_wine">
+                <span class="checkbox-custom"></span>
+                <span>Красное вино</span>
+              </label>
+              <label class="form-checkbox-label">
+                <input type="checkbox" name="drinks" value="cognac">
+                <span class="checkbox-custom"></span>
+                <span>Коньяк / Виски</span>
+              </label>
+              <label class="form-checkbox-label">
+                <input type="checkbox" name="drinks" value="vodka">
+                <span class="checkbox-custom"></span>
+                <span>Водка</span>
+              </label>
+              <label class="form-checkbox-label">
+                <input type="checkbox" name="drinks" value="non_alcoholic">
+                <span class="checkbox-custom"></span>
+                <span>Безалкогольные напитки</span>
+              </label>
+            </div>
+          </div>
+
+          <button type="submit" class="btn-rsvp-submit" id="btn-submit-form">
+            Отправить ответ
+          </button>
+        </form>
+      </div>
+
+      <div id="rsvp-success-message" style="display: none; text-align: center; padding: 40px 10px;">
+        <div style="font-size: 3rem; margin-bottom: 15px;">💌</div>
+        <h3 style="font-family: 'Prata', 'Didot', serif; font-size: 1.8rem; margin-bottom: 10px; color: #7a2e35; font-weight: 400;">Спасибо за Ваш ответ!</h3>
+        <p style="color: #555555; font-size: 1rem; line-height: 1.5;">Ваша анкета успешно сохранена. Будем очень рады видеть Вас на нашем празднике!</p>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/main.js?v=20261213-photos"></script>
+</body>
+</html>
