@@ -223,6 +223,24 @@ body.locked {
   z-index: 2;
 }
 
+/* Portrait phones: keep the outside frames in view as the Safari bars resize. */
+@media (max-width: 600px) and (orientation: portrait) {
+  .cover-polaroid {
+    padding: 6px 6px clamp(16px, 5vw, 25px);
+  }
+
+  .polaroid-pos-1 { width: 40%; left: -2%; top: 1%; transform: rotate(-10deg); }
+  .polaroid-pos-2 { width: 39%; left: 31%; top: 4%; transform: rotate(5deg); }
+  .polaroid-pos-3 { width: 37%; right: -1%; top: 1%; transform: rotate(11deg); }
+
+  .polaroid-pos-4 { width: 52%; left: 0; top: 26%; transform: rotate(-6deg); }
+  .polaroid-pos-5 { width: 52%; right: -1%; top: 23%; transform: rotate(8deg); }
+
+  .polaroid-pos-6 { width: 38%; left: 0; bottom: 7%; transform: rotate(-9deg); }
+  .polaroid-pos-7 { width: 39%; left: 30%; bottom: -1%; transform: rotate(4deg); }
+  .polaroid-pos-8 { width: 39%; right: 0; bottom: 5%; transform: rotate(-5deg); }
+}
+
 /* Soft vignette & radial darkener over collage */
 .cover-collage-overlay {
   position: absolute;
@@ -1252,7 +1270,7 @@ body.locked {
    ========================================================================== */
 .song-card {
   max-width: 370px;
-  margin: 20px auto 0;
+  margin: 0 auto;
   padding: 14px 14px 20px;
   background: #fff;
   box-shadow: var(--shadow-soft);
