@@ -1280,7 +1280,7 @@ body.locked {
   width: 100%;
   aspect-ratio: 1.4;
   object-fit: cover;
-  object-position: center 23%;
+  object-position: center 47%;
 }
 .song-card figcaption { padding: 19px 12px 10px; }
 .song-card p { font: 400 1rem/1.55 var(--font-editorial-serif); }
