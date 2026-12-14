@@ -1146,7 +1146,7 @@ body.locked {
   position: relative;
   width: 100%;
   background: var(--color-bg);
-  overflow-x: hidden;
+  overflow-x: clip;
   padding: 48px 16px 56px;
   text-align: center;
 }
@@ -1554,6 +1554,35 @@ body.locked {
   margin-top: 10px;
   box-shadow: 0 4px 14px rgba(107, 29, 37, 0.28);
   transition: var(--transition-smooth);
+}
+
+#rsvp-error {
+  color: #70232b;
+  font: 400 0.92rem/1.45 var(--font-sans);
+}
+
+.rsvp-modal-overlay { overscroll-behavior: contain; }
+.rsvp-modal-sheet { flex-shrink: 0; }
+
+@media (max-width: 600px), (max-height: 800px) {
+  .rsvp-modal-overlay { padding: 10px; }
+  .rsvp-modal-sheet { padding: 38px 20px 20px; }
+  .modal-sheet-deadline, .form-item { margin-bottom: 12px; }
+  .form-radio-group { gap: 0; }
+  .form-checkbox-group {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 2px 12px;
+  }
+  .form-radio-label, .form-checkbox-label { min-height: 32px; line-height: 1.2; }
+  .form-radio-label input, .form-checkbox-label input { flex-shrink: 0; margin-right: 7px; }
+  .form-text-field { font-size: 16px; }
+  .btn-rsvp-submit { margin-top: 2px; }
+}
+
+@media (max-height: 680px) {
+  .rsvp-modal-sheet { padding-top: 32px; padding-bottom: 14px; }
+  .modal-sheet-deadline, .form-item { margin-bottom: 9px; }
 }
 
 .btn-rsvp-submit:hover {

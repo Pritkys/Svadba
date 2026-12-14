@@ -59,8 +59,8 @@ window.WEDDING_CONFIG = {
   // НАСТРОЙКА GOOGLE ТАБЛИЦЫ:
   // Когда создадите Google Apps Script (инструкция ниже в чате), вставьте сюда ссылку Webhook:
   rsvpNotifications: {
-    useGoogleSheets: false, // переключите в true после добавления ссылки
-    googleScriptUrl: "",    // ссылка вида https://script.google.com/macros/s/AKfycb.../exec
+    useGoogleSheets: true,
+    googleScriptUrl: "https://script.google.com/macros/s/AKfycbwtK95wsFgyH7wnyuvhR6rLQ-3VJRADpV6KuNFKfN1-XlE7MO1o3v68kcjM0_fy4JE8/exec",    // ссылка вида https://script.google.com/macros/s/AKfycb.../exec
 
     useTelegram: false,
     telegramBotToken: "",

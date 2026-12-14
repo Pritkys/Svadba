@@ -296,6 +296,10 @@ function initRsvpModal() {
 
   // Отправка формы
   if (form) {
+    const submit = form.querySelector('[type=submit]');
+    const error = document.getElementById('rsvp-error');
+    let previousAnswers;
+    let submissionId;
     form.addEventListener('submit', async (e) => {
       e.preventDefault();
 
@@ -325,19 +329,36 @@ function initRsvpModal() {
         submittedAt: new Date().toLocaleString('ru-RU')
       };
 
-      // 1. Сохраняем локально в браузере (чтобы точно не потерялось)
+      if (submit.disabled) return;
+      submit.disabled = true;
+      error.hidden = true;
+      const connected = window.WEDDING_CONFIG?.rsvpNotifications?.useGoogleSheets;
       try {
-        const stored = JSON.parse(localStorage.getItem('wedding_rsvp_list') || '[]');
-        stored.push(rsvpData);
-        localStorage.setItem('wedding_rsvp_list', JSON.stringify(stored));
-      } catch (err) {
-        console.warn('LocalStorage save:', err);
+        if (connected) {
+          const answers = JSON.stringify([rsvpData.name, rsvpData.presence, rsvpData.drinks]);
+          if (answers !== previousAnswers) {
+            submissionId = crypto.randomUUID();
+            previousAnswers = answers;
+          }
+          submit.textContent = 'Отправляем…';
+          await sendToGoogleSheets({ ...rsvpData, id: submissionId });
+        } else {
+          const stored = JSON.parse(localStorage.getItem('wedding_rsvp_list') || '[]');
+          stored.push(rsvpData);
+          localStorage.setItem('wedding_rsvp_list', JSON.stringify(stored));
+          successCard.querySelector('p').textContent = 'Ответ сохранён на этом устройстве. Сбор ответов в таблицу пока выключен.';
+        }
+      } catch {
+        error.textContent = connected
+          ? 'Не удалось подтвердить отправку. Проверьте интернет и нажмите «Отправить ответ» ещё раз.'
+          : 'Не удалось сохранить ответ на этом устройстве.';
+        error.hidden = false;
+        return;
+      } finally {
+        submit.disabled = false;
+        submit.textContent = 'Отправить ответ';
       }
 
-      // 2. Отправляем в Google Таблицу (если настроена)
-      await sendToGoogleSheets(rsvpData);
-
-      // 3. Запускаем конфетти
       launchConfetti();
 
       // 4. Показываем благодарность
@@ -352,20 +373,14 @@ function initRsvpModal() {
 
 /* Отправка в Google Таблицу через Google Apps Script */
 async function sendToGoogleSheets(data) {
-  const cfg = window.WEDDING_CONFIG?.rsvpNotifications;
-  if (!cfg || !cfg.useGoogleSheets || !cfg.googleScriptUrl) return;
-
-  try {
-    await fetch(cfg.googleScriptUrl, {
-      method: 'POST',
-      mode: 'no-cors',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify(data)
-    });
-    console.log('Анкета успешно отправлена в Google Sheets!');
-  } catch (err) {
-    console.error('Ошибка отправки в Google Sheets:', err);
-  }
+  const url = window.WEDDING_CONFIG.rsvpNotifications.googleScriptUrl;
+  if (!url) throw new Error('Адрес Google Apps Script не задан');
+  const response = await fetch(url, {
+    method: 'POST',
+    body: JSON.stringify(data),
+    signal: AbortSignal.timeout(30000)
+  });
+  if (!response.ok || !(await response.json()).ok) throw new Error('Ответ не подтверждён');
 }
 
 /* ==========================================================================
